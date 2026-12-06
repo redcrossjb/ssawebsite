@@ -90,10 +90,11 @@ h2{font-size:clamp(28px,3.6vw,38px);line-height:1.2;color:var(--navy);font-weigh
 .card .for + .btns{margin-top:0}
 
 /* logos */
-.logos{padding:72px 0;border-top:1px solid var(--line)}
-.logo-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:8px}
-.logo-grid .logo{display:flex;align-items:center;justify-content:center;height:84px;padding:14px;border:1px solid var(--line);border-radius:10px;background:#fff}
-.logo-grid .logo img{max-width:100%;max-height:44px;width:auto;height:auto;filter:grayscale(100%);opacity:.75}
+.logos{padding:56px 0;border-top:1px solid var(--line)}
+.logo-grid{display:grid;grid-template-columns:repeat(8,1fr);gap:8px 20px;margin-top:8px;align-items:center}
+.logo-grid .logo{display:flex;align-items:center;justify-content:center;height:52px;padding:6px}
+.logo-grid .logo img{max-width:100%;max-height:26px;width:auto;height:auto;filter:grayscale(100%);opacity:.75}
+.logo-grid .logo img[data-t]{max-height:40px}
 .logo-grid .logo img.solid{filter:brightness(0);opacity:.65}
 .wp-band{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:20px;background:#fff;border:1.5px solid #c3c7d6;border-left:5px solid var(--navy);border-radius:10px;padding:24px 28px}
 .wp-band .tag{display:block;font-family:Montserrat,sans-serif;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--forest);margin-bottom:6px}
@@ -195,7 +196,7 @@ footer{border-top:1px solid var(--line);padding:48px 0;font-size:14px;color:var(
 @media (max-width:820px){
   .cards,.summits,.rn-grid,.offsite-grid,.book-band,.steps,.peaks{grid-template-columns:1fr}
   .creds{grid-template-columns:repeat(2,1fr)}
-  .logo-grid{grid-template-columns:repeat(3,1fr)}
+  .logo-grid{grid-template-columns:repeat(4,1fr);gap:4px 14px}
   .wp-band{flex-direction:column;align-items:flex-start}
   .about-grid{grid-template-columns:1fr;gap:32px}
   .about-photos{position:static;flex-direction:row}
@@ -324,10 +325,10 @@ footer{border-top:1px solid var(--line);padding:48px 0;font-size:14px;color:var(
       <div class="logo"><img src="/logos/pfizer.png" alt="Pfizer" loading="lazy"></div>
       <div class="logo"><img src="/logos/novartis.png" alt="Novartis" loading="lazy"></div>
       <div class="logo"><img src="/logos/fidelity.png" alt="Fidelity Investments" loading="lazy"></div>
-      <div class="logo"><img src="/logos/usaa.png" alt="USAA" loading="lazy"></div>
+      <div class="logo"><img data-t="1" src="/logos/usaa.png" alt="USAA" loading="lazy"></div>
       <div class="logo"><img src="/logos/statefarm.png" alt="State Farm" loading="lazy"></div>
-      <div class="logo"><img src="/logos/paramount.png" alt="Paramount" loading="lazy"></div>
-      <div class="logo"><img src="/logos/ey.png" alt="EY" loading="lazy"></div>
+      <div class="logo"><img data-t="1" src="/logos/paramount.png" alt="Paramount" loading="lazy"></div>
+      <div class="logo"><img data-t="1" src="/logos/ey.png" alt="EY" loading="lazy"></div>
       <div class="logo"><img src="/logos/kornferry.png" alt="Korn Ferry" loading="lazy"></div>
       <div class="logo"><img src="/logos/aecom.png" alt="AECOM" loading="lazy"></div>
       <div class="logo"><img src="/logos/fluor.png" alt="Fluor" loading="lazy"></div>
@@ -340,15 +341,16 @@ footer{border-top:1px solid var(--line);padding:48px 0;font-size:14px;color:var(
       <div class="logo"><img src="/logos/itt.png" alt="ITT" loading="lazy"></div>
       <div class="logo"><img src="/logos/solenis.svg" alt="Solenis" loading="lazy"></div>
       <div class="logo"><img src="/logos/urs.jpg" alt="URS" loading="lazy"></div>
+      <div class="logo"><img src="/logos/zcapital.svg" alt="Z Capital Group" loading="lazy"></div>
       <div class="logo"><img src="/logos/washingtongroup.png" alt="Washington Group International" loading="lazy"></div>
-      <div class="logo"><img src="/logos/hudson.png" alt="Hudson Talent Solutions" loading="lazy"></div>
+      <div class="logo"><img data-t="1" src="/logos/hudson.png" alt="Hudson Talent Solutions" loading="lazy"></div>
       <div class="logo"><img src="/logos/tcg.png" alt="The Christopher Group" loading="lazy"></div>
       <div class="logo"><img src="/logos/trilliumflow.webp" alt="Trillium Flow Technologies" loading="lazy" class="solid"></div>
-      <div class="logo"><img src="/logos/clementsfluids.webp" alt="Clements Fluids" loading="lazy"></div>
+      <div class="logo"><img data-t="1" src="/logos/clementsfluids.webp" alt="Clements Fluids" loading="lazy"></div>
       <div class="logo"><img src="/logos/stadler.png" alt="Stadler Construction" loading="lazy" class="solid"></div>
       <div class="logo"><img src="/logos/actiontarget.svg" alt="Action Target" loading="lazy" class="solid"></div>
       <div class="logo"><img src="/logos/handandstone.svg" alt="Hand and Stone Massage and Facial Spas" loading="lazy"></div>
-      <div class="logo"><img src="/logos/thejoint.svg" alt="The Joint Chiropractic" loading="lazy" class="solid"></div>
+      <div class="logo"><img data-t="1" src="/logos/thejoint.svg" alt="The Joint Chiropractic" loading="lazy" class="solid"></div>
       <div class="logo"><img src="/logos/fatcats.svg" alt="Fat Cats Entertainment" loading="lazy" class="solid"></div>
       <div class="logo"><img src="/logos/academian.svg" alt="Academian" loading="lazy" class="solid"></div>
     </div>
