@@ -78,3 +78,12 @@ form.contact input,form.contact select,form.contact textarea{width:100%;min-widt
 .logo-grid .logo img{max-height:20px}
 .logo-grid .logo img[data-t]{max-height:32px}
 @media (max-width:820px){.logo-grid{grid-template-columns:repeat(5,1fr);gap:2px 10px}.logo-grid .logo{height:44px}.logo-grid .logo img{max-height:16px}.logo-grid .logo img[data-t]{max-height:26px}}
+/* logo optical balance, round 2 */
+.logo-grid{gap:4px 18px}
+.logo-grid .logo{height:42px}
+.logo-grid .logo img{max-height:16px;max-width:76%}
+.logo-grid .logo img[data-t]{max-height:26px}
+.logo-grid .logo img[src*="walmart"],.logo-grid .logo img[src*="aecom"],.logo-grid .logo img[src*="alcon"],.logo-grid .logo img[src*="petco"],.logo-grid .logo img[src*="fluor"],.logo-grid .logo img[src*="urs"],.logo-grid .logo img[src*="zcapital"]{max-height:13px}
+@media (max-width:820px){.logo-grid .logo{height:38px}.logo-grid .logo img{max-height:13px;max-width:80%}.logo-grid .logo img[data-t]{max-height:22px}}
+.logo-grid .logo img[src*="cwru"],.logo-grid .logo img[src*="tcg"],.logo-grid .logo img[src*="washingtongroup"],.logo-grid .logo img[src*="kornferry"],.logo-grid .logo img[src*="handandstone"],.logo-grid .logo img[src*="novartis"]{max-width:100%;max-height:20px}
+.logo-grid .logo img[src*="lincolnelectric"],.logo-grid .logo img[src*="hudson"]{max-height:20px}
