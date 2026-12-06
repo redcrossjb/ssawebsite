@@ -84,6 +84,12 @@ h2{font-size:clamp(28px,3.6vw,38px);line-height:1.2;color:var(--navy);font-weigh
 .cred{background:#fff;border:1px solid var(--line);border-top:4px solid var(--forest);border-radius:10px;padding:18px 20px}
 .cred .big{display:block;font-family:Montserrat,sans-serif;font-size:26px;font-weight:800;color:var(--navy);line-height:1.15}
 .cred .small{display:block;font-size:14px;color:var(--muted);margin-top:6px;line-height:1.45}
+.cards.four{grid-template-columns:repeat(4,1fr);gap:18px}
+.cards.four .card{padding:24px 22px}
+.cards.four .card h3{font-size:19px;margin-bottom:10px}
+.cards.four .card p{font-size:15.5px;line-height:1.55;margin-bottom:20px}
+.cards.four .card .btn{padding:10px 16px;font-size:14px}
+@media (max-width:1060px){.cards.four{grid-template-columns:repeat(2,1fr)}}
 .cards.four .card.teams{border-top:5px solid var(--forest)}
 .cards.four .card.out{border-top:5px solid var(--green)}
 .card .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
@@ -194,7 +200,7 @@ footer{border-top:1px solid var(--line);padding:48px 0;font-size:14px;color:var(
 .legal-links{margin-left:12px}
 
 @media (max-width:820px){
-  .cards,.summits,.rn-grid,.offsite-grid,.book-band,.steps,.peaks{grid-template-columns:1fr}
+  .cards,.cards.four,.summits,.rn-grid,.offsite-grid,.book-band,.steps,.peaks{grid-template-columns:1fr}
   .creds{grid-template-columns:repeat(2,1fr)}
   .logo-grid{grid-template-columns:repeat(4,1fr);gap:4px 14px}
   .wp-band{flex-direction:column;align-items:flex-start}
@@ -267,35 +273,31 @@ footer{border-top:1px solid var(--line);padding:48px 0;font-size:14px;color:var(
 
     <div class="cards four">
       <article class="card one">
-        <span class="tag">1:1 Coaching · C-suite</span>
-        <h3>Coaching for the C-suite</h3>
-        <p>The higher you go, the fewer people will tell you the truth. I will. We start with Hogan so you can see how you show up under pressure, then work on the two or three things that matter most for you and your business. Confidential, direct, and built around your calendar.</p>
-        <p class="for"><strong>BEST FOR</strong><br>CEOs and C-suite leaders who want a sounding board that has sat in the seat.</p>
-        <div class="btns"><a class="btn btn-ghost" href="#contact" data-interest="Coaching for the C-suite">Talk about C-suite coaching</a></div>
+        <span class="tag">C-suite</span>
+        <h3>Coaching for the C&#8209;suite</h3>
+        <p>A confidential sounding board that has sat in the seat. We start with Hogan, then work on the two or three things that matter most.</p>
+        <div class="btns"><a class="btn btn-ghost" href="#contact" data-interest="Coaching for the C-suite">Let's talk</a></div>
       </article>
 
       <article class="card teams">
         <span class="tag">Leadership teams</span>
         <h3>Peak Performing Teams</h3>
-        <p>A leadership team can be full of strong people and still not perform as a team. I assess where your team stands on my Six Peak Model, work with the team on the gaps, and measure again 6 to 12 months later so you can see what actually moved.</p>
-        <p class="for"><strong>BEST FOR</strong><br>CEOs and CHROs who want their executive team pulling in one direction.</p>
+        <p>Assess your executive team on my Six Peak Model, work on the gaps, and measure what moved 6 to 12 months later.</p>
         <div class="btns"><a class="btn btn-ghost" href="/teams">See how it works</a></div>
       </article>
 
       <article class="card lead">
-        <span class="tag">1:1 Coaching · Successors</span>
-        <h3>Executive Coaching for C-Suite Successors</h3>
-        <p>You're capable, you're close, and something is still in the way. We name it, build the plan to address it, and hold you accountable to that plan. Sessions every other week, Hogan assessment insights, straight feedback, and access to me between sessions by text or email.</p>
-        <p class="for"><strong>BEST FOR</strong><br>High-potential leaders in or one level below the C-suite who are coachable and ready to hear the hard truth.</p>
-        <div class="btns"><a class="btn btn-ghost" href="/ascent">See the Leadership Ascent</a></div>
+        <span class="tag">Successors</span>
+        <h3>Coaching for C&#8209;Suite Successors</h3>
+        <p>For leaders one level below the C-suite. We name what's in the way, build the plan, and I hold you to it.</p>
+        <div class="btns"><a class="btn btn-ghost" href="/ascent">See the Ascent</a></div>
       </article>
 
       <article class="card out">
         <span class="tag">Organizations</span>
         <h3>Outplacement</h3>
-        <p>How people leave says a lot about the company they leave. I give departing leaders and employees a full career transition program and real coaching from a former CHRO, so they land their next role and speak well of you on the way out.</p>
-        <p class="for"><strong>BEST FOR</strong><br>Companies working through a reduction that want to take care of the people leaving.</p>
-        <div class="btns"><a class="btn btn-ghost" href="/outplacement">Learn about outplacement</a></div>
+        <p>A full career transition program and real coaching from a former CHRO for the people leaving your company.</p>
+        <div class="btns"><a class="btn btn-ghost" href="/outplacement">Learn more</a></div>
       </article>
     </div>
 
