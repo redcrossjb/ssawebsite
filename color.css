@@ -65,3 +65,10 @@
 .cards.four .card.one,.cards.four .card.teams,.cards.four .card.lead,.cards.four .card.out{border-top:2px solid var(--c)}
 form.contact > *{min-width:0}
 form.contact input,form.contact select,form.contact textarea{width:100%;min-width:0}
+.creds{grid-template-columns:repeat(5,1fr);gap:14px;max-width:none}
+.creds .cred{padding:16px 16px}
+.creds .cred .big{font-size:22px}
+.creds .cred .small{font-size:13.5px}
+.creds .cred:nth-child(5){border-top-color:var(--sky-deep,#3f6f8f)}
+@media (max-width:1060px){.creds{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:820px){.creds{grid-template-columns:repeat(2,1fr)}.creds .cred:nth-child(5){grid-column:1/-1}}
