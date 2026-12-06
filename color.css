@@ -72,3 +72,9 @@ form.contact input,form.contact select,form.contact textarea{width:100%;min-widt
 .creds .cred:nth-child(5){border-top-color:var(--sky-deep,#3f6f8f)}
 @media (max-width:1060px){.creds{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:820px){.creds{grid-template-columns:repeat(2,1fr)}.creds .cred:nth-child(5){grid-column:1/-1}}
+/* denser logo grid (44 logos in the same space) */
+.logo-grid{grid-template-columns:repeat(11,1fr);gap:6px 14px}
+.logo-grid .logo{height:50px;padding:4px}
+.logo-grid .logo img{max-height:20px}
+.logo-grid .logo img[data-t]{max-height:32px}
+@media (max-width:820px){.logo-grid{grid-template-columns:repeat(5,1fr);gap:2px 10px}.logo-grid .logo{height:44px}.logo-grid .logo img{max-height:16px}.logo-grid .logo img[data-t]{max-height:26px}}
