@@ -191,6 +191,9 @@ footer{border-top:1px solid var(--line);padding:48px 0;font-size:14px;color:var(
 .tagline{font-style:italic;color:var(--navy)}
 .mjj{margin-top:24px;padding-top:24px;border-top:1px solid var(--line)}
 
+/* ghl form embed */
+.ghl-form{min-height:769px;height:769px;margin-top:8px}
+.ghl-form iframe{display:block;min-height:769px}
 /* sms consent */
 .sms-consent{display:flex;flex-direction:column;gap:12px;background:var(--sage);border-left:4px solid var(--forest);border-radius:8px;padding:18px 20px}
 .sms-consent .consent{flex-direction:row;align-items:flex-start;gap:12px;font-family:"Open Sans",system-ui,sans-serif;font-size:14px;font-weight:400;line-height:1.55;color:var(--ink)}
@@ -415,31 +418,27 @@ footer{border-top:1px solid var(--line);padding:48px 0;font-size:14px;color:var(
     <span class="eyebrow">Start a conversation</span>
     <h2>Tell us what you're working on.</h2>
     <p class="lede" style="margin-bottom:32px">A few details help us come to the first call already useful. Jeff will reply within one business day.</p>
-    <form class="contact" id="contactForm">
-      <label>Name<input name="name" required autocomplete="name"></label>
-      <label>Email<input name="email" type="email" required autocomplete="email"></label>
-      <label class="full">Mobile phone (optional)<input name="phone" type="tel" autocomplete="tel" placeholder="Only if you want text updates"></label>
-      <label>Company &amp; title<input name="company"></label>
-      <label>LinkedIn URL<input name="linkedin" type="url" placeholder="https://linkedin.com/in/..."></label>
-      <label class="full">What would you like to talk about?
-        <select name="interest" id="interest">
-          <option>Coaching for the C-suite</option>
-          <option>Peak Performing Teams</option>
-          <option>Executive coaching for C-suite successors</option>
-          <option>Outplacement</option>
-          <option>C-Suite Ascent community</option>
-          <option>Speaking or facilitation</option>
-          <option>Something else</option>
-        </select>
-      </label>
-      <label class="full">What's the situation?<textarea name="message" rows="5" placeholder="A few sentences is plenty."></textarea></label>
-      <div class="full sms-consent">
-        <label class="consent"><input type="checkbox" name="sms_service" value="yes"><span>By checking this box, I consent to receive non-marketing text messages from <strong>SIX SUMMIT LEADERSHIP LLC</strong> (doing business as Six Summit Advisors) about <strong>appointment reminders, account updates, service alerts, and support-related communications</strong> at the phone number provided. Message frequency varies. Message and data rates may apply. Text HELP for assistance, reply STOP to opt out.</span></label>
-        <label class="consent"><input type="checkbox" name="sms_marketing" value="yes"><span>By checking this box, I consent to receive marketing and promotional text messages, including special offers, program and event announcements, and new resources, from <strong>SIX SUMMIT LEADERSHIP LLC</strong> (doing business as Six Summit Advisors) at the phone number provided. Message frequency varies. Message and data rates may apply. Text HELP for assistance, reply STOP to opt out.</span></label>
-        <p class="fine">Both boxes are optional and unchecked. Consent to receive text messages is not a condition of any purchase or service, and checking a box does not sign you up for email or accept any other terms. No mobile information will be shared with third parties or affiliates for marketing or promotional purposes.</p>
-      </div>
-      <div class="full"><button class="btn btn-solid" type="submit">Send</button><p class="fine form-legal"><a href="/privacy">Privacy Policy</a> | <a href="/terms#sms">Terms of Service</a></p></div>
-    </form>
+    <div class="ghl-form">
+      <iframe
+        src="https://api.leadconnectorhq.com/widget/form/Qz1ygEyneAS5cvw6KS8S"
+        style="width:100%;height:100%;border:none;border-radius:8px"
+        id="inline-Qz1ygEyneAS5cvw6KS8S"
+        data-layout="{'id':'INLINE'}"
+        data-trigger-type="alwaysShow"
+        data-trigger-value=""
+        data-activation-type="alwaysActivated"
+        data-activation-value=""
+        data-deactivation-type="neverDeactivate"
+        data-deactivation-value=""
+        data-form-name="A2P Opt-In"
+        data-height="769"
+        data-layout-iframe-id="inline-Qz1ygEyneAS5cvw6KS8S"
+        data-form-id="Qz1ygEyneAS5cvw6KS8S"
+        data-cookie-consent="true"
+        data-cookie-consent-provider="auto"
+        title="A2P Opt-In"></iframe>
+    </div>
+    <script src="https://link.msgsndr.com/js/form_embed.js"></script>
     <p class="alt">Prefer to skip the form? <a href="https://api.leadconnectorhq.com/widget/bookings/sixsummit-jeff-15" target="_blank" rel="noopener">Book a discovery call</a> or email <a href="mailto:jbettinger@sixsummitadvisors.com">jbettinger@sixsummitadvisors.com</a>.</p>
   </div>
 </section>
@@ -462,46 +461,6 @@ footer{border-top:1px solid var(--line);padding:48px 0;font-size:14px;color:var(
 
 <script>
 document.getElementById('yr').textContent = new Date().getFullYear();
-(function(){var t=new URLSearchParams(location.search).get('topic');var sel=document.getElementById('interest');if(t&&[].some.call(sel.options,function(o){return o.text===t;}))sel.value=t;})();
-document.querySelectorAll('[data-interest]').forEach(function(a){
-  a.addEventListener('click', function(){ document.getElementById('interest').value = a.dataset.interest; });
-});
-var EMAIL_ENDPOINT = 'https://formsubmit.co/ajax/jbettinger@sixsummitadvisors.com';
-function emailJeff(subject, fields){
-  var payload = Object.assign({ _subject: subject, _template: 'table' }, fields);
-  return fetch(EMAIL_ENDPOINT, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-    body: JSON.stringify(payload)
-  });
-}
-document.getElementById('contactForm').addEventListener('submit', function(e){
-  e.preventDefault();
-  var f = e.target, v = function(n){ return (f[n].value || '').trim(); };
-  var btn = f.querySelector('button[type="submit"]');
-  btn.disabled = true;
-  btn.textContent = 'Sending...';
-  emailJeff('Six Summit inquiry: ' + v('interest'), {
-    Name: v('name'), Email: v('email'), 'Company and title': v('company'),
-    LinkedIn: v('linkedin'), 'Interested in': v('interest'), Situation: v('message'),
-    Phone: v('phone'),
-    'SMS consent (service)': f.sms_service.checked ? 'Yes' : 'No',
-    'SMS consent (marketing)': f.sms_marketing.checked ? 'Yes' : 'No',
-    'Consent captured': new Date().toISOString() + ' on ' + location.href,
-    _replyto: v('email')
-  }).then(function(r){
-    if (!r.ok) throw new Error('send failed');
-    f.innerHTML = '<p class="full" style="font-size:17px;color:var(--ink)">Thanks, ' + v('name').split(' ')[0] +
-      ". Your note is on its way, and Jeff will reply within one business day.</p>";
-  }).catch(function(){
-    var body = 'Name: ' + v('name') + '\nEmail: ' + v('email') + '\nPhone: ' + v('phone') + '\nCompany/Title: ' + v('company') +
-               '\nLinkedIn: ' + v('linkedin') + '\nInterested in: ' + v('interest') + '\n\n' + v('message');
-    window.location.href = 'mailto:jbettinger@sixsummitadvisors.com?subject=' +
-      encodeURIComponent('Six Summit inquiry: ' + v('interest')) + '&body=' + encodeURIComponent(body);
-    btn.disabled = false;
-    btn.textContent = 'Send';
-  });
-});
 </script>
 </body>
 </html>
